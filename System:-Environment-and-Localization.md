@@ -6,7 +6,7 @@ Each Neato is outfitted with an upwards-facing camera to track ceiling-mounted f
 
 ```ar_tools``` was originally set up for a single bot.  Our fork reconciles individual agents' coordinate frame tranforms into a single world reference frame.   
 
-(https://drive.google.com/open?id=0B55vsX2B3wPOU2Q2cjc1WUszZDg)
+!(https://drive.google.com/open?id=0B55vsX2B3wPOU2Q2cjc1WUszZDg)
 
 ### Camera Calibration
 
