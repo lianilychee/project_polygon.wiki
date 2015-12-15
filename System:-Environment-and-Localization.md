@@ -4,8 +4,12 @@ Accurate and precise localization - knowledge of each agent’s position and hea
 
 Each Neato is outfitted with an upwards-facing camera to track ceiling-mounted fiducials.  Six unique fiducials are placed throughout the TODO by TODO arena.  The package [```ar_tools```](http://github.com/lianilychee/ar_tools) calculates the bot's position and heading by comparing the seen fiducial a library of fiducials.
 
-### Calibration
+```ar_tools``` was originally set up for a single bot.  Our fork reconciles individual agents' coordinate frame tranforms into a single world reference frame.   
 
-Camera calibration 
+(https://drive.google.com/open?id=0B55vsX2B3wPOU2Q2cjc1WUszZDg)
+
+### Camera Calibration
+
+Each Neato's camera is slightly different, in terms of both characterization and mounting.  These differences, although seemingly minute, greatly affect localization quality.
 
 ## Process
