@@ -1,3 +1,5 @@
+Welcome to project_polygon!
+
 In a month and a half, we created a robotic swarm in which each individual agent moves to represent the vertex of a regular polygon whose number of sides equals the number of swarm agents.
 
 TODO: IMAGE OF OBJECTIVE
