@@ -6,7 +6,7 @@ Each Neato is outfitted with an upwards-facing camera to track ceiling-mounted f
 
 ```ar_tools``` was originally set up for a single bot.  Our fork reconciles individual agents' coordinate frame tranforms into a single world reference frame.   
 
-![tf frame](https://github.com/lianilychee/project_polygon/tree/wiki_images/tf_modded.png)
+![tf frame](https://github.com/lianilychee/project_polygon/blob/wiki_images/wiki_images/tf_modded)
 
 ### Camera Calibration
 
