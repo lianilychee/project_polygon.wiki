@@ -4,6 +4,8 @@ Accurate and precise localization - knowledge of each agent’s position and hea
 
 Each Neato is outfitted with an upwards-facing camera to track ceiling-mounted fiducials.  Six unique fiducials are placed throughout the TODO by TODO arena.  The package [```ar_tools```](http://github.com/lianilychee/ar_tools) calculates the bot's position and heading by comparing the seen fiducial a library of fiducials.
 
+TODO: IMAGE OF ARENA + FIDUCIALS OVERLAYED
+
 ```ar_tools``` was originally set up for a single bot.  Our fork reconciles individual agents' coordinate frame tranforms into a single world reference frame, called ```STAR```.   
 
 ![tf frame](https://github.com/lianilychee/project_polygon/blob/wiki_images/wiki_images/tf_modded)
