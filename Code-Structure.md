@@ -13,7 +13,7 @@ Below is a class/interaction diagram showing our code structure:
 * _**sensing_radius**_, each agent's artificially set sensing range
 * an array _**others**_ containing the locations of all agents within the sensing range.
 
-Each ```agent``` instance subscribes to its topic ```/robot[n]/packet```.  With the information in the packet, the agent calculates its destination point, all the while publishing to ```/robot[n]/STAR_pose/continuous```.
+Each ```agent``` instance subscribes to its topic ```/robot[n]/packet```.  With the information in the packet, [the agent calculates its destination point](https://github.com/lianilychee/project_polygon/wiki/System:-Governing-Equations), all the while publishing to ```/robot[n]/STAR_pose/continuous```.
 
 
 ### Rationale: Our Definition of Swarms
