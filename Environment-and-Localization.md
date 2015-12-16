@@ -12,7 +12,9 @@ _Top view shot of environment with fiducials overlaid._
 ```ar_tools``` was originally set up for a single bot.  Our fork reconciles individual agents' coordinate frame tranforms into a single world reference frame, called ```STAR```.   
 
 ![tf frame](https://github.com/lianilychee/project_polygon/blob/wiki_images/wiki_images/tf_modded)
-_Modified (current) TF frame._
+_Modified (current)
+***
+ TF frame._
 
 ### Camera Calibration
 
