@@ -15,3 +15,5 @@ TODO: IMAGE OF ARENA + FIDUCIALS OVERLAYED
 Each Neato's camera is slightly different, in terms of both characterization and mounting.  These differences, although seemingly minute, greatly affect localization quality.
 
 ## Process
+
+Before we integrated AR localization of robots in the world frame, we were using odom frame, computed based on wheel odometry.We had to start all of robot in a line and we were not able to start them in different location. 
