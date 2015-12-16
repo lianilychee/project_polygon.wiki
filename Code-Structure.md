@@ -2,4 +2,4 @@ Our code consists largely of object-oriented ROS nodes and helper scripts to sim
 
 Below is a class/interaction diagram showing our code structure:
 
-!(https://github.com/lianilychee/project_polygon/blob/wiki_images/wiki_images/class_interaction.PNG)
+![](https://github.com/lianilychee/project_polygon/blob/wiki_images/wiki_images/class_interaction.PNG)
