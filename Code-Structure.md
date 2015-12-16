@@ -11,7 +11,7 @@ Below is a class/interaction diagram showing our code structure:
 * _**sensing_radius**_, each agent's artificially set sensing range
 * an array _**others**_ containing the locations of all agents within the sensing range.
 
-
+/why 
 
 the facilitates communication between agents by publishing information packets to each robot
 
