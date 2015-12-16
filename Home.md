@@ -12,14 +12,12 @@ Our swarm agents were modified Neato robots outfitted with Raspberry Pis and cam
 
 ### Process overview
 
-1. Summary of steps we took: 
-2. Figure out ways to connect to multiple robots, subscribe, and publish to multiple robots.
-3. Research algorithm/paper and found a paper by Lorenzo Sabattini, Cristian Secchi, and Cesare Fantuzzi: Arbitrarily shaped formations of mobile robots: artificial potential fields and coordinate transformation. The paper perfectly aligns with our goal: forming polygon with robots.
-4. With the helpful equations from the paper, we create simulation using matplotlib. Although this simulation is not exactly the same as in the real world, it was helpful in debugging. 
+Summary of steps we took to accomplish this project:
+1. Figure out ways to connect to multiple robots, subscribe, and publish to multiple robots.
+2. Research algorithm/paper and found a paper by Lorenzo Sabattini, Cristian Secchi, and Cesare Fantuzzi: Arbitrarily shaped formations of mobile robots: artificial potential fields and coordinate transformation. The paper perfectly aligns with our goal: forming polygon with robots.
+3. With the helpful equations from the paper, we create simulation using matplotlib. Although this simulation is not exactly 4. the same as in the real world, it was helpful in debugging. 
 5. Figured out how to translate robots from point A to point B. 
 6. Simulate polygon formation behavior in Gazebo.
 7. In Gazebo, we were able to figure out how to connect to multiple robots and moving robot from point A to point B.
 8. Modify Ar_Pose to localize robots in common reference frame with AR markers.
-9. Tune parameters.
- 
-Try with real robot in world frame and tune parameter
+Test in real life and tune parameters.
