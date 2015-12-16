@@ -4,6 +4,8 @@ Below is a class/interaction diagram showing our code structure:
 
 ![](https://github.com/lianilychee/project_polygon/blob/wiki_images/wiki_images/class_interaction.PNG)
 
+### About the nodes
+
 ```omniscient``` knows the positions of all agents by subscribing to the topics ```/robot[n]/STAR_pose/continuous```.  Based on the agents' locations, it publishes information packets to the topics ```/robot[n]/packet```.  Each packet contains:
 * three constants _**k_a**_, _**k_b**_, and _**k_c**_ that play into our [governing equations](https://github.com/lianilychee/project_polygon/wiki/System:-Governing-Equations)
 * _**centroid**_, the point each agent converges upon
