@@ -13,6 +13,7 @@ Our swarm agents were modified Neato robots outfitted with Raspberry Pis and cam
 ### Process overview
 
 Summary of steps we took to accomplish this project:
+
 1. Figure out ways to connect to multiple robots, subscribe, and publish to multiple robots.
 
 2. Research algorithm/paper and found a paper by Lorenzo Sabattini, Cristian Secchi, and Cesare Fantuzzi: Arbitrarily shaped formations of mobile robots: artificial potential fields and coordinate transformation. The paper perfectly aligns with our goal: forming polygon with robots.
