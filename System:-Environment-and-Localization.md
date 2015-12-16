@@ -1,4 +1,4 @@
-## Final System
+## FINAL SYSTEM
 
 Accurate and precise localization - knowledge of each agent’s position and heading in relation to the world frame - is critical for each agent to successfully calculate and navigate to its destination.  To do this, we executed ground-truth localization.
 
@@ -14,6 +14,6 @@ TODO: IMAGE OF ARENA + FIDUCIALS OVERLAYED
 
 Each Neato's camera is slightly different, in terms of both characterization and mounting.  These differences, although seemingly minute, greatly affect localization quality.
 
-## Process
+## PROCESS
 
 Before we integrated AR localization of robots in the world frame, we were using the ```odom``` frame, computed based on wheel odometry.  We had to start all the robots in a line and we were not able to start them in different location. 
