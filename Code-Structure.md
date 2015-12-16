@@ -4,7 +4,7 @@ Below is a class/interaction diagram showing our code structure:
 
 ![](https://github.com/lianilychee/project_polygon/blob/wiki_images/wiki_images/class_interaction.PNG)
 
-### About the nodes
+### About the Nodes
 
 ```omniscient``` knows the positions of all agents by subscribing to the topics ```/robot[n]/STAR_pose/continuous```.  Based on the agents' locations, it publishes information packets to the topics ```/robot[n]/packet```.  Each packet contains:
 * three constants _**k_a**_, _**k_b**_, and _**k_c**_ that play into our [governing equations](https://github.com/lianilychee/project_polygon/wiki/System:-Governing-Equations)
@@ -13,8 +13,7 @@ Below is a class/interaction diagram showing our code structure:
 * _**sensing_radius**_, each agent's artificially set sensing range
 * an array _**others**_ containing the locations of all agents within the sensing range.
 
-/why 
+Each ```agent``` instance subscribes to its topic ```/robot[n]/packet```.  With the information in the packet, the agent calculates its destination point, all the while publishing to ```/robot[n]/STAR_pose/continuous```.
 
-the facilitates communication between agents by publishing information packets to each robot
 
-```agent```
+### Rationale: Our Definition of Swarms
