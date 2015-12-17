@@ -18,7 +18,7 @@ _Modified (current) TF frame._
 
 Each Neato's camera is slightly different, in terms of both characterization and mounting.  These differences, although seemingly minute, greatly affect localization quality.  There were four factors we had to account for: environment, camera thresholding, camera location, and camera tilt.
 
-*Environment*: The camera optimizes its settings on robot launch.  The cameras were spotting ceiling mounted fiducials positioned directly adjacent to bright extremely bright fluorescent lights.  This resulted in an image comprised of very bright lights and very dark ceiling tiles, meaning the fidicials, also cast in shadow, were not visible.  To counteract this, we would dim the lights before launch, launch the robots, then restore the lights.  This resulted in washing out the ceiling tiles
+_***Environment***_: The camera optimizes its settings on robot launch.  The cameras were spotting ceiling mounted fiducials positioned directly adjacent to bright extremely bright fluorescent lights.  This resulted in an image comprised of very bright lights and very dark ceiling tiles, meaning the fidicials, also cast in shadow, were not visible.  To counteract this, we would dim the lights before launch, launch the robots, then restore the lights.  This resulted in washing out the ceiling tiles
 
 
 *Camera thresholding*: 
