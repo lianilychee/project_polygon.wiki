@@ -2,6 +2,8 @@
 
 <a href="https://www.youtube.com/watch?v=8uw644GapwU" target="_blank">VIDEO: MATHEMATICAL SIMULATION</a>
 
+<a href="https://www.youtube.com/watch?v=5KcrzOYErLw" target="_blank">VIDEO: GAZEBO SIMULATION</a>
+
 ## PROCESS
 
 After choosing this project and beginning to work on it, we came across a very useful paper by Lorenzo Sabattini, Cristian Secchi, and Cesare Fantuzzi titled _Arbitrarily shaped formations of mobile robots: artificial potential fields and coordinate transformation_. In this paper, they did exactly what our project was aiming to do: make robots form polygons. So instead of reinventing the wheel, we decided to investigate and use the algorithm described in the paper. The general concept is that the robots are attracted to a centroid, but repelled by other robots. When these forces are balanced, the robots will be arranged in a polygon formation.
