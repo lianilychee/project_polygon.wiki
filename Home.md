@@ -14,18 +14,20 @@ Our swarm agents were modified Neato robots outfitted with Raspberry Pis and cam
 
 Summary of steps we took to accomplish this project:
 
-1. Figure out ways to connect to multiple robots, subscribe, and publish to multiple robots.
+1. Figured out ways to connect to multiple robots, subscribe, and publish to multiple robots.
 
-2. Research algorithm/paper and found a paper by Lorenzo Sabattini, Cristian Secchi, and Cesare Fantuzzi: Arbitrarily shaped formations of mobile robots: artificial potential fields and coordinate transformation. The paper perfectly aligns with our goal: forming polygon with robots.
+2. Researched algorithms and found a paper by Lorenzo Sabattini, Cristian Secchi, and Cesare Fantuzzi: _Arbitrarily shaped formations of mobile robots: artificial potential fields and coordinate transformation_. The paper perfectly aligns with our goal: forming polygon with robots.
 
-3. With the helpful equations from the paper, we create simulation using matplotlib. Although this simulation is not exactly 4. the same as in the real world, it was helpful in debugging. 
+3. Created a simulation using matplotlib using the helpful equations from the paper. Although this simulation is not exactly the same as in the real world, it was helpful in verifying that we correctly translated the math into code.
 
-5. Figured out how to translate robots from point A to point B. 
+4. Figured out how to convert the mathematical model to differential drive command velocities. 
 
-6. Simulate polygon formation behavior in Gazebo.
+5. Figured out how to create multiple robots in Gazebo and simulated polygon formation behavior.
 
-7. In Gazebo, we were able to figure out how to connect to multiple robots and moving robot from point A to point B.
+6. Tested polygon formation behavior with real robots using odometry for localization.
 
-8. Modify Ar_Pose to localize robots in common reference frame with AR markers.
+7. Modified ar_pose to localize robots in a common reference frame with AR markers.
 
-9. Test in real life and tune parameters.
+8. Tested polygon formation behavior with real robots using ar_pose for localization.
+
+9. Tuned parameters to improve behavior.
