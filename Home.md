@@ -2,7 +2,7 @@ Welcome to project_polygon!
 
 In a month and a half, we created a robotic swarm in which each individual agent moves to represent the vertex of a regular polygon whose number of sides equals the number of swarm agents.
 
-VIDEO: NEATOS FORM POLYGON VERTICES
+[VIDEO: NEATOS FORM POLYGON VERTICES](https://youtu.be/SJBrRcx-kMQ)
 
 ![objective](https://github.com/lianilychee/project_polygon/blob/wiki_images/wiki_images/goal.jpg)
 
