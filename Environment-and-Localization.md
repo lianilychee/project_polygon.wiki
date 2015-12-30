@@ -29,4 +29,4 @@ _Although this photo was taken with a phone, one can clearly see that the bright
 
 ## PROCESS
 
-Before we integrated AR localization of robots in the world frame, we were using the ```odom``` frame, computed based on wheel odometry.  We had to start all the robots in a line and we were not able to start them in different location. 
+Before we integrated AR localization of robots in the world frame, we were localizing based on ```/robot[n]/odom```.  For simplicity's sake, we had to start all the robots in a consistently spaced line and hard-code those positions as offsets.
